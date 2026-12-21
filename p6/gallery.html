@@ -9,8 +9,8 @@
   .marquee-track {
     display: flex;
     width: max-content;
-    gap: 38px;              /* Khoảng cách giữa TẤT CẢ ảnh đều đúng 1 cm */
-    padding-right: 38px;    /* Đảm bảo chỗ nối vòng lặp cũng đúng 1 cm */
+    gap: 38px;
+    padding-right: 38px;
     animation: scroll-left 28s linear infinite;
   }
   .marquee:hover .marquee-track { animation-play-state: paused; }
@@ -26,25 +26,19 @@
     0%   { transform: translateX(0); }
     100% { transform: translateX(-50%); }
   }
-  @keyframes scroll-left {
-    0%   { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
 </style>
 </head>
 <body>
   <div class="marquee">
     <div class="marquee-track">
+      <!-- Cụm 1: Chỉ giữ các ảnh .PNG, .jpg, .png (bỏ 2 file .HEIC bị lỗi) -->
       <img src="%E1%BA%A2nh%201.PNG" alt="">
       <img src="%E1%BA%A2nh%202.jpg" alt="">
-      <img src="%E1%BA%A2nh%203.HEIC" alt="">
-      <img src="%E1%BA%A2nh%204.heic" alt="">
       <img src="%E1%BA%A2nh%205.png" alt="">
 
+      <!-- Cụm 2: Lặp lại y hệt Cụm 1 -->
       <img src="%E1%BA%A2nh%201.PNG" alt="">
       <img src="%E1%BA%A2nh%202.jpg" alt="">
-      <img src="%E1%BA%A2nh%203.HEIC" alt="">
-      <img src="%E1%BA%A2nh%204.heic" alt="">
       <img src="%E1%BA%A2nh%205.png" alt="">
     </div>
   </div>
